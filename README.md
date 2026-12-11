@@ -1,6 +1,6 @@
 # SooFye
 
-Reproductor de música estilo Spotify para **PC (Windows)** y **Android**: YouTube Music, letras sincronizadas, videoclips, descargas para escuchar sin conexión y Jam para escuchar en grupo.
+Reproductor de música para **PC (Windows)** y **Android**: letras sincronizadas, videoclips, descargas para escuchar sin conexión y Jam para escuchar en grupo.
 
 ## Descargar
 
