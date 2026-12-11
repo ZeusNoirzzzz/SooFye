@@ -25,7 +25,8 @@ Todas las versiones están en [Versiones](https://github.com/ZeusNoirzzzz/SooFye
 
 ## Verificar las descargas
 
-- PC 0.1.10, `SooFye-win-x64.zip`: SHA-256 `2756bc3582ec7edfb4c1917af8a963b570bfd7fe3ad93c3a771b89c8b29e3139`
+- **PC 0.1.10**, `SooFye-win-x64.zip`: SHA-256 `2756bc3582ec7edfb4c1917af8a963b570bfd7fe3ad93c3a771b89c8b29e3139`.
+- **Android 2.0.0-beta.12**, `SooFye-android-ebba022.apk`: SHA-256 `feea628e1311d651a06888c7e80ee99a9c326731e408aa3ae47388e64ad278c3`. Certificado de firma (SHA-256): `A0:70:73:03:70:F1:AB:14:16:C3:A3:08:1A:3F:88:9C:7D:2C:49:AA:8F:03:2A:C1:A0:5B:98:AF:AF:9A:3D:7B`. [VirusTotal: ningún antivirus lo marca (0 de 67)](https://www.virustotal.com/gui/file/feea628e1311d651a06888c7e80ee99a9c326731e408aa3ae47388e64ad278c3).
 
 ## Licencias
 
